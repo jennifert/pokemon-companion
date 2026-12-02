@@ -1,55 +1,66 @@
-# Pokémon Soul Yellow
+# Pokémon Companion
 
 🚧 **This project is currently in development.**
 
-Pokémon Soul Yellow is a personal Pokémon Yellow update project based on the `pret/pokeyellow` disassembly.
+Pokémon Companion is a personal companion website for a collection of Pokémon enhancement projects based on existing disassembly and decompilation projects. It provides game-specific reference guides, walkthroughs and documentation for each patch, with one shared website codebase.
 
-This repository contains the source code for the **Pokémon Soul Yellow companion website**. The site will provide detailed documentation for the patch, including changes from the original game and information useful while playing.
+Originally created for Pokémon Soul Yellow, this repository is being expanded to support multiple games.
+
+## Games
+
+| Game | Base project | Planned site section |
+| --- | --- | --- |
+| Pokémon Soul Yellow | `pret/pokeyellow` | `/soul-yellow/` |
+| Pokémon Crystal Complete | `pret/pokecrystal` | `/crystal-complete/` |
+| Pokémon Verdant | `pokeemerald-expansion` | `/verdant/` |
+| Pokémon Platinum Overhaul (working title) | `pret/pokeplatinum` | `/platinum/` |
+| Pokémon HGSS enhancement (working title) | `pret/pokeheartgold` | `/hgss/` |
+
+Soul Yellow is the first implementation. Other game sections will be added as their data and documentation become ready.
 
 ## Companion Site
 
-Planned documentation includes:
+Inspired by classic reference sites such as Serebii and Psypoke, the planned documentation includes:
 
-* Pokédex, including updated movesets and evolution methods
-* Wild Pokémon encounters by location
-* Hidden items and other location information
-* In-game trades
-* TM and HM lists
-* Gym Leader teams
-* Elite Four and Champion teams
-* Post-Champion rematches
-* Important characters and NPCs
-* Partner Pikachu changes and new interactions
-* Gameplay and mechanical changes
-* Shops, items, and evolution methods
-* Patch information and release notes
+- Pokédex, including stats, typings, abilities where applicable, movesets and evolution methods.
+- AttackDex, AbilityDex and ItemDex.
+- Wild Pokémon encounters, hidden items and other location information.
+- In-game trades, shops, item prices and acquisition methods.
+- TM and HM lists, compatibility and locations, including changes from the original games.
+- Gym Leader, Elite Four, Champion and other trainer teams, including rematches.
+- Important characters, NPCs, gifts, events and game-specific features, such as partner Pikachu.
+- Gameplay and mechanical changes, optional game modes and special feature guides.
+- Walkthroughs, patch information, version-specific documentation and release notes.
 
-The goal is to provide a reference guide similar in purpose to classic Pokémon game guide sites, while documenting the features and changes specific to Pokémon Soul Yellow.
+## Technology and development
+
+The planned website uses [Eleventy (11ty)](https://www.11ty.dev/), Nunjucks templates, Markdown and game-specific structured data. Shared templates and components will support each game's distinct mechanics and visual identity.
+
+See the [project guide](docs/project-guide.md) for the proposed architecture, data conventions, migration checklist and development roadmap.
 
 ## Team Builder
 
-Pokémon Soul Yellow will use my existing Pokémon Team Builder rather than maintaining a separate version of the application.
+All companion sections will use my existing Pokémon Team Builder rather than maintaining separate copies of the application.
 
-The companion site will link to the builder with the Soul Yellow game database selected using:
+- [Open Pokémon Team Builder](https://team-builder-app-7tqzs.ondigitalocean.app/)
+- [View Team Builder source code](https://github.com/jennifert/pokemon-builder-public)
 
-`?game-id=soul-yellow`
+The website will link to the appropriate game database using a query parameter such as `?game-id=soul-yellow`. Game-specific links will be enabled once the corresponding datasets are supported by the builder.
 
-This keeps the Team Builder as a shared project while allowing Pokémon Soul Yellow players to jump directly into the appropriate game data.
+The Team Builder's SQLite migration is a separate project.
 
 ## Downloads
 
-**Pokémon Soul Yellow does not distribute Pokémon Yellow ROM files or pre-patched ROMs.**
+**This project does not distribute Pokémon ROM files or pre-patched ROMs.**
 
-When releases become available, this project will provide **patch files only** through GitHub Releases.
-
-Players are responsible for obtaining their own compatible copy of Pokémon Yellow and applying the patch themselves.
+When releases become available, links will direct players to patch files provided through the relevant game project's GitHub Releases. Players are responsible for obtaining their own compatible copy of the original game and applying the patch themselves.
 
 ## Credits
 
-Pokémon sprites used by the companion Pokédex are sourced from the [PokeAPI Sprites repository](https://github.com/PokeAPI/sprites).
+Pokémon sprites used by the companion Pokédex are sourced from the [PokeAPI Sprites repository](https://github.com/PokeAPI/sprites). Additional asset sources and implementation credits will be documented as development progresses.
 
-Additional project and implementation credits will be added as development progresses.
+Thanks to the pret and pokeemerald-expansion communities for their work on the underlying projects. Pokémon and related intellectual property belong to their respective owners. This is an unofficial fan project.
 
 ## Status
 
-Pokémon Soul Yellow and its companion website are works in progress. Features, game data, documentation, and site structure may change before the first release.
+The companion website and its associated game projects are works in progress. Features, game data, documentation and site structure may change before release. This README describes the intended multi-game website, not a claim that every listed feature is already implemented.
