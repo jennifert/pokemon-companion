@@ -55,6 +55,18 @@ The Team Builder's SQLite migration is a separate project.
 
 When releases become available, links will direct players to patch files provided through the relevant game project's GitHub Releases. Players are responsible for obtaining their own compatible copy of the original game and applying the patch themselves.
 
+## Licensing
+
+The original source code of Pokémon Companion is licensed under the [MIT License](LICENSE).
+
+Original walkthroughs, guides, checklists and other written content are licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/), except where otherwise indicated.
+
+Third-party dependencies and assets remain subject to their respective licences and copyright notices.
+
+Pokémon characters, names, sprites, artwork, music and other proprietary game materials are not covered by the project's licences.
+
+Pokémon Companion is an independent, unofficial fan project and is not affiliated with or endorsed by Nintendo, Game Freak, Creatures Inc. or The Pokémon Company.
+
 ## Credits
 
 Pokémon sprites used by the companion Pokédex are sourced from the [PokeAPI Sprites repository](https://github.com/PokeAPI/sprites). Additional asset sources and implementation credits will be documented as development progresses.

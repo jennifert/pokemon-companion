@@ -1,0 +1,31 @@
+
+{
+  "name": "pokemon-companion",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A shared companion website for Pokémon enhancement projects.",
+  "type": "module",
+  "scripts": {
+    "dev": "eleventy --serve",
+    "build": "eleventy"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jennifert/pokemon-companion.git"
+  },
+  "keywords": [
+    "pokemon",
+    "rom-hacking",
+    "eleventy",
+    "companion-site"
+  ],
+  "author": "Jennifer Tesolin",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/jennifert/pokemon-companion/issues"
+  },
+  "homepage": "https://github.com/jennifert/pokemon-companion#readme",
+  "dependencies": {
+    "@11ty/eleventy": "^3.1.8"
+  }
+}

@@ -12,6 +12,7 @@ Use Serebii as inspiration for interconnected reference databases and Psypoke as
 
 - **Selected:** Stable Eleventy (11ty) 3.x, rather than Astro or Next.js, based on existing experience with Eleventy.
 - **Selected CSS framework:** Birch CSS, with project-specific styles and themes.
+- **Selected JavaScript:** Native ES Modules (ESM), using `"type": "module"` in `package.json`. CommonJS should only be used where dependency compatibility requires it.
 - **Proposed:** Nunjucks, Markdown, Python extraction scripts, JSON exports and static hosting.
 - **Future consideration:** Build Awesome integration when stable and suitable. The project owner has backed Build Awesome Pro through its Kickstarter campaign.
 - **Experimental development:** Alpha and canary releases may be evaluated in separate branches.
@@ -479,6 +480,17 @@ Do not make automatic scraping of third-party guide websites part of the pipelin
 Distribute patch files only, through the relevant ROM hack releases; never distribute original or pre-patched ROMs. Provide compatible base-game requirements and patching instructions. Keep website code, game code and Team Builder source links distinguishable, plus credits for upstream projects and assets.
 
 Existing Soul Yellow sprite attribution: [PokeAPI Sprites](https://github.com/PokeAPI/sprites). Verify asset permissions and credits before expanding the site. Do not assume the website's future code license covers third-party assets.
+
+### Licensing
+
+- Original website source code: MIT.
+- Original written content and downloadable guides: CC BY 4.0.
+- Third-party dependencies: their respective licences.
+- Proprietary Pokémon assets and game-derived materials: excluded from the project's licensing grants.
+
+Preserve all required upstream copyright and licence notices, including those associated with Birch CSS and Pico CSS.
+
+Maintain third-party asset attribution and licensing information. The project must not claim ownership of proprietary Pokémon intellectual property or grant permissions beyond the rights it holds.
 
 ### Contact and player support
 
