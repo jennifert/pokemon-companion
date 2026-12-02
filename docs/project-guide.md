@@ -11,7 +11,8 @@ Use Serebii as inspiration for interconnected reference databases and Psypoke as
 ### Technology decisions
 
 - **Selected:** Stable Eleventy (11ty) 3.x, rather than Astro or Next.js, based on existing experience with Eleventy.
-- **Proposed:** Nunjucks, Markdown, Pico CSS plus custom styles, Python extraction scripts, JSON exports and static hosting.
+- **Selected CSS framework:** Birch CSS, with project-specific styles and themes.
+- **Proposed:** Nunjucks, Markdown, Python extraction scripts, JSON exports and static hosting.
 - **Future consideration:** Build Awesome integration when stable and suitable. The project owner has backed Build Awesome Pro through its Kickstarter campaign.
 - **Experimental development:** Alpha and canary releases may be evaluated in separate branches.
 - **Separate project:** Pokémon Team Builder and its SQLite migration.
@@ -330,6 +331,38 @@ Use shared base, game, dex and walkthrough layouts, with components for stats, t
 
 Use CSS custom properties for individual game themes. Suggested colours: yellow for Soul Yellow, blue for Crystal, green for Verdant, silver for Platinum, gold/silver for HGSS. Verify contrast in light and dark modes. Use semantic HTML, labelled controls, keyboard access, visible focus, meaningful alternative text and responsive tables. Keep core guide content accessible without JavaScript.
 
+### CSS framework and styling conventions
+
+Pokémon Companion will initially use [Birch CSS](https://github.com/jennifert/birch-css), a personal continuation of Pico CSS 2.1.1.
+
+Development should follow a semantic HTML-first, classless-first approach while retaining optional CSS classes for advanced components, responsive layouts and styling variants.
+
+Where practical, a customized Birch CSS build should combine semantic containers with optional component classes.
+
+#### Separation of responsibilities
+
+Birch CSS should remain a general-purpose CSS framework suitable for multiple websites and applications.
+
+General improvements to typography, forms, navigation, accessibility, layout and reusable components should be considered for inclusion in Birch CSS.
+
+Pokémon-specific components, layouts, type badges, sprites, reference tables and game themes should remain within the Pokémon Companion repository.
+
+A separate Pokémon-specific fork of Birch CSS is not currently planned.
+
+#### Dependencies and maintenance
+
+- Host compiled stylesheets locally rather than relying on an external CDN.
+- Use a known Birch CSS release or pinned source revision for reproducible builds.
+- Preserve original Pico CSS copyright and licence notices.
+- Minimize unnecessary framework-specific dependencies.
+- Keep custom components and templates portable.
+- Introduce additional components only when required.
+- Verify accessibility through automated and manual testing.
+
+Build Awesome and other suitable technologies may be evaluated in separate experimental branches.
+
+Development of Pokémon Companion must not be delayed by unrelated Birch CSS improvements or framework migration work.
+
 ### Gameplay demonstrations
 
 The companion website may include short, original gameplay recordings demonstrating modified mechanics, Pokémon abilities, moves, evolution methods, encounters and other gameplay changes.
@@ -414,6 +447,10 @@ Do not make automatic scraping of third-party guide websites part of the pipelin
 - [ ] Add locations, evolutions, TM/HM, trainer and shop templates.
 - [ ] Add Team Builder and source links.
 - [ ] Verify generated URLs and accessibility.
+- [ ] Integrate a pinned version of Birch CSS.
+- [ ] Evaluate a Birch CSS build with semantic containers and optional component classes.
+- [ ] Establish shared CSS custom properties and game-specific themes.
+- [ ] Create a component demonstration page for visual and accessibility testing.
 
 ### Phase 3 — Soul Yellow documentation
 
@@ -470,7 +507,8 @@ As Pokémon Companion is a personal hobby project, response times are not guaran
 
 - Final domain name and deployment URL.
 - Actual existing Soul Yellow structure and migration steps.
-- Exact stable Eleventy 3.x release, styling approach and build commands.
+- Exact stable Eleventy 3.x release and build commands.
+- Initial Birch CSS revision and custom build configuration.
 - Future Build Awesome compatibility and migration requirements.
 - Confirmed game IDs and Team Builder readiness.
 - Final names of Platinum and HGSS projects.
